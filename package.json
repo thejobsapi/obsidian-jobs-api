@@ -1,0 +1,10 @@
+{
+  "name":"obsidian-jobs-api",
+  "version":"0.1.0",
+  "author":"Jobs API <contact@thejobsapi.com>",
+  "license":"MIT",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"esbuild obsidian.js --bundle --format=cjs --platform=node --target=es2020 --external:obsidian --outfile=main.js","test":"node --test test.mjs"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}

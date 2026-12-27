@@ -1,0 +1,10 @@
+{
+  "id": "jobs-api",
+  "name": "Jobs API",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.0",
+  "description": "Insert a linked opening into a hiring brief, internal job board or recruiting note.",
+  "author": "Jobs API",
+  "authorUrl": "https://thejobsapi.com",
+  "isDesktopOnly": false
+}
